@@ -13,7 +13,7 @@ const Main = ({ children, router }) => {
                 />
                 <meta
                     name="description"
-                    content="Stephane Gelibert's personal website."
+                    content="Stephane Gelibert, Software Engineer at AWS specializing in DevOps and cloud."
                 />
                 <meta name="author" content="Stephane Gelibert" />
                 <meta name="author" content="ShinysArc" />
@@ -28,7 +28,7 @@ const Main = ({ children, router }) => {
                 <meta name="twitter:creator" content="@ShinysArc" />
                 <meta
                     name="twitter:description"
-                    content="Stephane Gelibert's personal website."
+                    content="Stephane Gelibert, Software Engineer at AWS specializing in DevOps and cloud."
                 />
                 <meta
                     name="twitter:image"

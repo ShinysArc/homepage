@@ -23,7 +23,21 @@ import {
     IoLogoInstagram,
     IoMail
 } from 'react-icons/io5'
-import { useTranslation } from 'next-i18next'
+import { Trans, useTranslation } from 'next-i18next'
+
+const ExternalLink = props => (
+    <Link target="_blank" rel="noopener noreferrer" {...props} />
+)
+
+const ABOUT_LINKS = {
+    aws: <ExternalLink href="https://aws.amazon.com" />,
+    codebuild: <ExternalLink href="https://aws.amazon.com/codebuild/" />,
+    microvm: (
+        <ExternalLink href="https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/" />
+    ),
+    resume: <Link as={NextLink} href="/resume" />,
+    mail: <Link href="mailto:contact@stephanegelibert.com" />
+}
 
 const Page = () => {
     const { t } = useTranslation('common')
@@ -70,22 +84,19 @@ const Page = () => {
                         {t('index.about.title')}
                     </Heading>
                     <Paragraph>
-                        {t('index.about.text_1')}
-                        <br />
-                        {t('index.about.text_2')}
-                        <br />
-                        {t('index.about.text_3')}{' '}
-                        <Link href="https://aws.amazon.com">
-                            Amazon Web Services
-                        </Link>{' '}
-                        {t('index.about.text_4')} {t('index.about.text_5')}{' '}
-                        <Link as={NextLink} href="/resume">
-                            {t('index.about.text_6')}
-                        </Link>{' '}
-                        {t('index.about.text_7')}{' '}
-                        <Link href="mailto:contact@stephanegelibert.com">
-                            {t('index.about.text_8')}
-                        </Link>
+                        <Trans
+                            t={t}
+                            i18nKey="index.about.work"
+                            components={ABOUT_LINKS}
+                        />
+                    </Paragraph>
+                    <Paragraph>{t('index.about.interests')}</Paragraph>
+                    <Paragraph>
+                        <Trans
+                            t={t}
+                            i18nKey="index.about.contact"
+                            components={ABOUT_LINKS}
+                        />
                     </Paragraph>
                     <Box align="center" my={4}>
                         <Button
@@ -94,40 +105,9 @@ const Page = () => {
                             rightIcon={<ChevronRightIcon />}
                             colorScheme="teal"
                         >
-                            {t('index.about.portfolio')}
+                            {t('index.about.projects')}
                         </Button>
                     </Box>
-                </Section>
-
-                <Section delay={0.3}>
-                    <Heading as="h3" variant="section-title">
-                        {t('index.skills.title')}
-                    </Heading>
-                    <List>
-                        <ListItem>
-                            <BioYear>
-                                {t('index.skills.programming_languages')}
-                            </BioYear>
-                            Golang, C, C++, Java, C#, Python,
-                            JavaScript/TypeScript
-                        </ListItem>
-                        <ListItem>
-                            <BioYear>{t('index.skills.tools')}</BioYear>
-                            AWS EC2, ECS, S3, DynamoDB, CloudFormation,
-                            Cloudwatch, CDK; Kubernetes, Docker, VMWare ESXi,
-                            Ansible
-                        </ListItem>
-                        <ListItem>
-                            <BioYear>
-                                {t('index.skills.languages.title')}
-                            </BioYear>
-                            {t('index.skills.languages.content')}
-                        </ListItem>
-                        <ListItem>
-                            <BioYear>Certifications</BioYear>
-                            {t('index.skills.driving_license')}
-                        </ListItem>
-                    </List>
                 </Section>
 
                 <Section delay={0.3}>
@@ -137,7 +117,7 @@ const Page = () => {
                     <List spacing={6}>
                         <ListItem>
                             <BioYear>Amazon Web Services</BioYear>
-                            <Badge>2024 - Present</Badge>
+                            <Badge>2024 - {t('index.present')}</Badge>
                             <br />
                             {t('index.experience.aws_codebuild_1')}
                             <Link
@@ -158,22 +138,45 @@ const Page = () => {
                             {t('index.experience.criteo')}
                         </ListItem>
                         <ListItem>
-                            <BioYear>Ephemere</BioYear>
-                            <Badge>2023 - 2024</Badge>
-                            <br />
-                            {t('index.experience.ephemere')}
-                        </ListItem>
-                        <ListItem>
-                            <BioYear>Google Developer Student Club</BioYear>
-                            <Badge>2022 - 2023</Badge>
-                            <br />
-                            {t('index.experience.gdsc')}
-                        </ListItem>
-                        <ListItem>
                             <BioYear>Odin Vision</BioYear>
                             <Badge>2022</Badge>
                             <br />
                             {t('index.experience.odin_vision')}
+                        </ListItem>
+                    </List>
+                </Section>
+
+                <Section delay={0.3}>
+                    <Heading as="h3" variant="section-title">
+                        {t('index.skills.title')}
+                    </Heading>
+                    <List>
+                        <ListItem>
+                            <BioYear>
+                                {t('index.skills.programming_languages')}
+                            </BioYear>
+                            Golang, C, C++, Java, C#, Python,
+                            JavaScript/TypeScript
+                        </ListItem>
+                        <ListItem>
+                            <BioYear>{t('index.skills.tools')}</BioYear>
+                            AWS EC2, ECS, S3, DynamoDB, CloudFormation,
+                            CloudWatch, CDK; Kubernetes, Docker, VMware ESXi,
+                            Ansible, NixOS
+                        </ListItem>
+                        <ListItem>
+                            <BioYear>{t('index.skills.ai.title')}</BioYear>
+                            {t('index.skills.ai.content')}
+                        </ListItem>
+                        <ListItem>
+                            <BioYear>
+                                {t('index.skills.languages.title')}
+                            </BioYear>
+                            {t('index.skills.languages.content')}
+                        </ListItem>
+                        <ListItem>
+                            <BioYear>Certifications</BioYear>
+                            {t('index.skills.driving_license')}
                         </ListItem>
                     </List>
                 </Section>
@@ -229,12 +232,8 @@ const Page = () => {
                         Bio
                     </Heading>
                     <BioSection>
-                        <BioYear>2024 - Present</BioYear>
+                        <BioYear>2024 - {t('index.present')}</BioYear>
                         {t('index.bio.aws')}
-                    </BioSection>
-                    <BioSection>
-                        <BioYear>2018 - 2024</BioYear>
-                        {t('index.bio.epita')}
                     </BioSection>
                     <BioSection>
                         <BioYear>2024</BioYear>
@@ -243,6 +242,10 @@ const Page = () => {
                     <BioSection>
                         <BioYear>2022</BioYear>
                         {t('index.bio.odin')}
+                    </BioSection>
+                    <BioSection>
+                        <BioYear>2018 - 2024</BioYear>
+                        {t('index.bio.epita')}
                     </BioSection>
                     <BioSection>
                         <BioYear>2018</BioYear>
@@ -261,7 +264,7 @@ const Page = () => {
                     <List spacing={6}>
                         <ListItem>
                             <Paragraph>
-                                <BioYear>Taekwondo</BioYear>
+                                <BioYear>Taekwon-Do</BioYear>
                                 {t('index.love.taekwondo')}
                             </Paragraph>
                         </ListItem>

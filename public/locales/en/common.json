@@ -7,19 +7,14 @@
     "main_page": "Go to main page",
     "404": "We cannot seem to find the page you are looking for.",
     "index": {
-        "greetings": "Hi, I'm a Software Engineer based in Berlin, Germany.",
+        "greetings": "Hi, I'm a Software Engineer at AWS, based in Berlin, Germany.",
         "dev_eng_pho": "Developer, engineer, photographer",
         "about": {
             "title": "About",
-            "text_1": "I'm Stephane Gelibert, a graduate engineer from EPITA, based in Berlin, Germany. I'm passionate about everything to do with computing, programming and development. I'm particularly passionate about DevOps.",
-            "text_2": "When not online, I love hanging out with my camera.",
-            "text_3": "I'm currently working at ",
-            "text_4": "as a Software Engineer.",
-            "text_5": "If my profile piques your interest, you can ",
-            "text_6": "click here to see my resume",
-            "text_7": " or ",
-            "text_8": "contact me!",
-            "portfolio": "My portfolio"
+            "work": "I'm a Software Engineer at <aws>Amazon Web Services</aws>, where I work on <codebuild>AWS CodeBuild</codebuild>. I recently helped build and launch <microvm>Lambda MicroVM compute</microvm>, which runs each customer build in its own isolated MicroVM.",
+            "interests": "DevOps and cloud infrastructure are what I enjoy most, so much that I also run my own servers at home. When I'm offline, I'm usually behind a camera or training Taekwon-Do.",
+            "contact": "If you'd like to know more, take a look at <resume>my resume</resume> or <mail>get in touch</mail>.",
+            "projects": "My projects"
         },
         "skills": {
             "title": "Skills",
@@ -27,18 +22,20 @@
             "tools": "Tools",
             "languages": {
                 "title": "Languages",
-                "content": "French, Chinese Mandarin, English (TOEIC 965)"
+                "content": "French (native), Mandarin Chinese (native), English (TOEIC 965/990)"
             },
-            "driving_license": "Driving license"
+            "driving_license": "Driving license",
+            "ai": {
+                "title": "AI",
+                "content": "Kiro, Claude; spec-driven development, building AI agents, software factories, MCP"
+            }
         },
         "experience": {
             "title": "Professional experience",
             "aws_codebuild_1": "Software Engineer. Working on ",
             "aws_codebuild_2": ", a fully managed build service that compiles source code, runs tests, and produces ready-to-deploy software packages.",
-            "aws_mde": "Previously I worked on AWS MDE (Managed Development Environment). A fully managed service that provides safe, scalable and sandboxed compute containers optimized for software development use cases. MDE powers services such as AWS CloudShell, AWS Q Transform, AWS App Studio, Amazon Sagemaker, Salesforce Code Builder and integrating with many more services.",
+            "aws_mde": "Previously, I worked on AWS MDE (Managed Development Environment), a fully managed service that provides safe, scalable and sandboxed compute containers optimized for software development use cases. MDE powers services such as AWS CloudShell, AWS Q Transform, AWS App Studio, Amazon SageMaker, Salesforce Code Builder and integrates with many more.",
             "criteo": "Software Development Engineer Intern. I was part of the Relational Database Service team, which is a team of SREs. I integrated PostgreSQL into the company's infrastructure using Kubernetes.",
-            "ephemere": "President. I was in charge of all the events of the club, along with the other board members who helped me. The events included prestations for the other clubs (covers, stands), as well as the integration weekends (WEI) and events for the members of the club.",
-            "gdsc": "Engagement Director. I was in charge of the community engagement and making sure the club stays active.",
             "odin_vision": "Software Engineer Intern. I was working on the company's main product called CADDIE by developing new features and fixing bugs."
         },
         "side": {
@@ -51,8 +48,8 @@
             "this_link": "this link"
         },
         "bio": {
-            "aws": "Working at AWS as a Software Engineer.",
-            "epita": "Student at Epita engineering school.",
+            "aws": "Joined Amazon Web Services as a Software Engineer.",
+            "epita": "Graduated from EPITA with a Master of Engineering in Computer Science.",
             "criteo": "Worked at Criteo as an intern.",
             "odin": "Worked at Odin Vision as an intern.",
             "bac": "Obtained the scientific baccalaureate, with honors.",
@@ -60,13 +57,14 @@
         },
         "love": {
             "title": "I ",
-            "taekwondo": "I have been practicing Taekwondo for a few years and I have to say I fell in love with it. I always enjoy a fun kicking session. I train in the ITF style.",
+            "taekwondo": "I've been practicing Taekwon-Do for a few years, and I fell in love with it. I train in the ITF style, and I'm always up for a good kicking session.",
             "photography_title": "Photography",
-            "photography": "I discovered photography when I first joined Epita. I was astonished by the sheer amount of possibilities it can lead to. So I instantly joined the photography club and bought a camera with my first salary. I often shoot cosplay photos for my girlfriend, and actively participate in club activities. I was the president of my school's photography club: ",
+            "photography": "I got into photography through my engineering school's photography club, and bought my first camera with my first salary. I often shoot cosplay photos for my wife. I was also the president of the club, ",
             "music_title": "Music",
             "music": "I listen to pretty much everything. My range can go from K-Pop to good old Power Metal. A big shoutout to DragonForce and Dreamcatcher, these are probably my favorite groups ever. But yeah, as long as it's good, I can vibe to it."
         },
-        "contact": "Contact me"
+        "contact": "Contact me",
+        "present": "Present"
     },
     "projects": {
         "title": "Projects",

@@ -7,19 +7,14 @@
     "main_page": "Page principale",
     "404": "Nous ne parvenons pas à trouver la page que vous cherchez.",
     "index": {
-        "greetings": "Salut, je suis ingénieur logiciel basé à Berlin, Allemagne.",
+        "greetings": "Salut, je suis ingénieur logiciel chez AWS, basé à Berlin, en Allemagne.",
         "dev_eng_pho": "Développeur, ingénieur, photographe",
         "about": {
             "title": "À propos",
-            "text_1": "Je suis Stéphane Gelibert, ingénieur diplômé de l'EPITA, basé à Berlin, Allemagne. Je suis passionné par tout ce qui touche à l'informatique, à la programmation et au développement. Je suis particulièrement passionné par le DevOps.",
-            "text_2": "Quand je ne suis pas en ligne, j'aime passer du temps avec mon appareil photo.",
-            "text_3": "Je travaille actuellement chez ",
-            "text_4": "en tant qu'Ingénieur Logiciel.",
-            "text_5": "Si mon profil attire votre attention, vous pouvez ",
-            "text_6": "cliquer ici pour voir mon CV",
-            "text_7": " ou ",
-            "text_8": "me contacter !",
-            "portfolio": "Mon portfolio"
+            "work": "Je suis ingénieur logiciel chez <aws>Amazon Web Services</aws>, où je travaille sur <codebuild>AWS CodeBuild</codebuild>. J'ai récemment participé au développement et au lancement de la prise en charge de <microvm>Lambda MicroVM</microvm>, qui exécute chaque build client dans sa propre MicroVM isolée.",
+            "interests": "Le DevOps et l'infrastructure cloud sont ce que je préfère, au point de gérer aussi mes propres serveurs à la maison. Hors ligne, je suis généralement derrière un appareil photo ou à l'entraînement de Taekwon-Do.",
+            "contact": "Pour en savoir plus, consultez <resume>mon CV</resume> ou <mail>contactez-moi</mail>.",
+            "projects": "Mes projets"
         },
         "skills": {
             "title": "Compétences",
@@ -27,18 +22,20 @@
             "tools": "Outils",
             "languages": {
                 "title": "Langues",
-                "content": "Français, Chinois Mandarin, Anglais (TOEIC 965)"
+                "content": "Français (natif), chinois mandarin (natif), anglais (TOEIC 965/990)"
             },
-            "driving_license": "Permis de conduire (B)"
+            "driving_license": "Permis de conduire (B)",
+            "ai": {
+                "title": "IA",
+                "content": "Kiro, Claude ; développement piloté par les spécifications, création d'agents IA, software factories, MCP"
+            }
         },
         "experience": {
             "title": "Expérience professionnelle",
             "aws_codebuild_1": "Software Engineer. Je travaille actuellement sur ",
             "aws_codebuild_2": ", un service de compilation entièrement géré qui compile le code source, exécute des tests et produit des applications prêtes à être déployées.",
-            "aws_mde": "Auparavant j'ai contribué à AWS MDE (Managed Development Environment). Un service fournissant des conteneurs sécurisés, évolutifs et isolés, optimisés pour différents cas d'utilisation centrés sur le développement logiciel. MDE alimente des services tels que AWS CloudShell, AWS Q Transform, AWS App Studio, Amazon SageMaker, Salesforce Code Builder, et s'intègre à de nombreux autres services.",
+            "aws_mde": "Auparavant, j'ai contribué à AWS MDE (Managed Development Environment), un service fournissant des conteneurs sécurisés, évolutifs et isolés, optimisés pour différents cas d'utilisation centrés sur le développement logiciel. MDE alimente des services tels que AWS CloudShell, AWS Q Transform, AWS App Studio, Amazon SageMaker, Salesforce Code Builder, et s'intègre à de nombreux autres services.",
             "criteo": "Software Development Engineer Intern. Je faisais partie de l'équipe Relational Database Service, qui est une équipe de SREs. J'ai intégré PostgreSQL dans l'infrastructure de l'entreprise en utilisant Kubernetes.",
-            "ephemere": "Président. J'étais en charge des événements de l'association, avec les autres membres du bureau. Les événements comprenaient des prestations pour les autres associations (couvertures, stands), ainsi que les week-ends d'intégration (WEI) et les événements pour les membres de l'association.",
-            "gdsc": "Engagement Director. J'étais chargé de l'engagement communautaire et de veiller à ce que le club reste actif.",
             "odin_vision": "Software Engineer Intern. Je travaillais sur le produit principal de l'entreprise, CADDIE, en développant de nouvelles fonctionnalités et en corrigeant les bogues."
         },
         "side": {
@@ -51,8 +48,8 @@
             "this_link": "ce lien"
         },
         "bio": {
-            "aws": "CDI chez Amazon Web Services en tant qu'ingénieur logiciel.",
-            "epita": "Étudiant à Epita, école d'ingénieur.",
+            "aws": "Ingénieur logiciel chez Amazon Web Services.",
+            "epita": "Diplômé de l'EPITA, école d'ingénieurs en informatique.",
             "criteo": "Stage chez Criteo.",
             "odin": "Stage chez Odin Vision.",
             "bac": "Obtenu le baccalauréat scientifique, mention bien.",
@@ -60,13 +57,14 @@
         },
         "love": {
             "title": "J'",
-            "taekwondo": "Je pratique le Taekwondo depuis quelques années et j'en suis tombé amoureux. Je suis toujours partant pour une séance d'entrainement. Je pratique le style ITF.",
+            "taekwondo": "Je pratique le Taekwon-Do depuis quelques années et j'en suis tombé amoureux. Je pratique le style ITF et je suis toujours partant pour une séance d'entraînement.",
             "photography_title": "Photographie",
-            "photography": "J'ai découvert la photographie lorsque j'ai rejoint Epita. J'ai été étonné par la quantité de possibilités qu'elle offre. J'ai donc immédiatement rejoint l'association de photographie et j'ai acheté un appareil photo avec mon premier salaire. Je prends souvent des photos de cosplay pour ma petite amie et je participe activement aux activités de l'association. J'ai été le président de l'association de photographie de mon école : ",
+            "photography": "J'ai découvert la photographie grâce à l'association photo de mon école d'ingénieurs, et j'ai acheté mon premier appareil avec mon premier salaire. Je prends souvent des photos de cosplay pour ma femme. J'ai aussi été président de l'association, ",
             "music_title": "Musique",
             "music": "J'écoute à peu près tout. Allant de la K-Pop au bon vieux Power Metal. Un gros bigup à DragonForce et Dreamcatcher, qui sont probablement mes groupes préférés tous genres confondus. Mais oui, tant que c'est de la bonne musique, je vais l'apprécier."
         },
-        "contact": "Contactez-moi"
+        "contact": "Contactez-moi",
+        "present": "Aujourd'hui"
     },
     "projects": {
         "title": "Projets",
