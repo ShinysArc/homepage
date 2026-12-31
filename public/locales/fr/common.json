@@ -10,7 +10,7 @@
         "greetings": "Salut, je suis ingénieur logiciel basé à Berlin, Allemagne.",
         "dev_eng_pho": "Développeur, ingénieur, photographe",
         "about": {
-            "title": "A propos",
+            "title": "À propos",
             "text_1": "Je suis Stéphane Gelibert, ingénieur diplômé de l'EPITA, basé à Berlin, Allemagne. Je suis passionné par tout ce qui touche à l'informatique, à la programmation et au développement. Je suis particulièrement passionné par le DevOps.",
             "text_2": "Quand je ne suis pas en ligne, j'aime passer du temps avec mon appareil photo.",
             "text_3": "Je travaille actuellement chez ",
@@ -32,12 +32,12 @@
             "driving_license": "Permis de conduire (B)"
         },
         "experience": {
-            "title": "Experience professionnelle",
+            "title": "Expérience professionnelle",
             "aws_codebuild_1": "Software Engineer. Je travaille actuellement sur ",
             "aws_codebuild_2": ", un service de compilation entièrement géré qui compile le code source, exécute des tests et produit des applications prêtes à être déployées.",
             "aws_mde": "Auparavant j'ai contribué à AWS MDE (Managed Development Environment). Un service fournissant des conteneurs sécurisés, évolutifs et isolés, optimisés pour différents cas d'utilisation centrés sur le développement logiciel. MDE alimente des services tels que AWS CloudShell, AWS Q Transform, AWS App Studio, Amazon SageMaker, Salesforce Code Builder, et s'intègre à de nombreux autres services.",
             "criteo": "Software Development Engineer Intern. Je faisais partie de l'équipe Relational Database Service, qui est une équipe de SREs. J'ai intégré PostgreSQL dans l'infrastructure de l'entreprise en utilisant Kubernetes.",
-            "ephemere": "Président. J'étais en charge des les événements de l'association, avec les autres membres du bureau. Les événements comprenaient des prestations pour les autres associations (couvertures, stands), ainsi que les week-ends d'intégration (WEI) et les événements pour les membres de l'association.",
+            "ephemere": "Président. J'étais en charge des événements de l'association, avec les autres membres du bureau. Les événements comprenaient des prestations pour les autres associations (couvertures, stands), ainsi que les week-ends d'intégration (WEI) et les événements pour les membres de l'association.",
             "gdsc": "Engagement Director. J'étais chargé de l'engagement communautaire et de veiller à ce que le club reste actif.",
             "odin_vision": "Software Engineer Intern. Je travaillais sur le produit principal de l'entreprise, CADDIE, en développant de nouvelles fonctionnalités et en corrigeant les bogues."
         },
@@ -52,7 +52,7 @@
         },
         "bio": {
             "aws": "CDI chez Amazon Web Services en tant qu'ingénieur logiciel.",
-            "epita": "Etudiant à Epita, école d'ingénieur.",
+            "epita": "Étudiant à Epita, école d'ingénieur.",
             "criteo": "Stage chez Criteo.",
             "odin": "Stage chez Odin Vision.",
             "bac": "Obtenu le baccalauréat scientifique, mention bien.",
@@ -60,9 +60,9 @@
         },
         "love": {
             "title": "J'",
-            "taekwondo": "Je pratique le Taekwondo depuis quelques années et j'en suis tombée amoureux. Je suis toujours partant pour une séance d'entrainement. Je pratique le style ITF.",
+            "taekwondo": "Je pratique le Taekwondo depuis quelques années et j'en suis tombé amoureux. Je suis toujours partant pour une séance d'entrainement. Je pratique le style ITF.",
             "photography_title": "Photographie",
-            "photography": "J'ai découvert la photographie lorsque j'ai rejoint Epita. J'ai été étonnée par la quantité de possibilités qu'elle offre. J'ai donc immédiatement rejoint l'association de photographie et j'ai acheté un appareil photo avec mon premier salaire. Je prends souvent des photos de cosplay pour ma petite amie et je participe activement aux activités de l'association. J'ai été le président de l'association de photographie de mon école : ",
+            "photography": "J'ai découvert la photographie lorsque j'ai rejoint Epita. J'ai été étonné par la quantité de possibilités qu'elle offre. J'ai donc immédiatement rejoint l'association de photographie et j'ai acheté un appareil photo avec mon premier salaire. Je prends souvent des photos de cosplay pour ma petite amie et je participe activement aux activités de l'association. J'ai été le président de l'association de photographie de mon école : ",
             "music_title": "Musique",
             "music": "J'écoute à peu près tout. Allant de la K-Pop au bon vieux Power Metal. Un gros bigup à DragonForce et Dreamcatcher, qui sont probablement mes groupes préférés tous genres confondus. Mais oui, tant que c'est de la bonne musique, je vais l'apprécier."
         },

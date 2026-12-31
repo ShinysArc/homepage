@@ -1,5 +1,5 @@
 import Head from 'next/head'
-import NavBar from '../navbar.js'
+import NavBar from '../navbar'
 import { Box, Container } from '@chakra-ui/react'
 import Footer from '../footer'
 
@@ -7,21 +7,44 @@ const Main = ({ children, router }) => {
     return (
         <Box as="main" pb={8}>
             <Head>
-                <meta name="viewport" content="width=device-width, initial-scale=1" />
-	    	    <meta name="description" content="Stephane Gelibert's personal website."/>
+                <meta
+                    name="viewport"
+                    content="width=device-width, initial-scale=1"
+                />
+                <meta
+                    name="description"
+                    content="Stephane Gelibert's personal website."
+                />
                 <meta name="author" content="Stephane Gelibert" />
                 <meta name="author" content="ShinysArc" />
-                <link rel="shortcut icon" href="/favicon.png" type="image/x-icon" />
-                <meta name="twitter:title" content="Stephane Gelibert" />
+                <link rel="icon" href="/favicon.png" type="image/png" />
+                <meta
+                    key="twitter:title"
+                    name="twitter:title"
+                    content="Stephane Gelibert"
+                />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:site" content="@ShinysArc" />
                 <meta name="twitter:creator" content="@ShinysArc" />
-                <meta name="twitter:description" content="Stephane Gelibert's personal website." />
-                <meta name="twitter:image" content="https://stephanegelibert.com/card.png" />
+                <meta
+                    name="twitter:description"
+                    content="Stephane Gelibert's personal website."
+                />
+                <meta
+                    name="twitter:image"
+                    content="https://stephanegelibert.com/card.png"
+                />
                 <meta property="og:site_name" content="Stephane Gelibert" />
-                <meta name="og:title" content="Stephane Gelibert" />
+                <meta
+                    key="og:title"
+                    property="og:title"
+                    content="Stephane Gelibert"
+                />
                 <meta property="og:type" content="website" />
-                <meta property="og:image" content="https://stephanegelibert.com/card.png" />
+                <meta
+                    property="og:image"
+                    content="https://stephanegelibert.com/card.png"
+                />
                 <title>Stephane Gelibert</title>
             </Head>
 
@@ -29,7 +52,7 @@ const Main = ({ children, router }) => {
 
             <Container maxW="container.md" pt={14}>
                 {children}
-                {<Footer />}
+                <Footer />
             </Container>
         </Box>
     )

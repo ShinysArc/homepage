@@ -19,11 +19,11 @@ import { HamburgerIcon } from '@chakra-ui/icons'
 import ThemeToggleButton from './theme-toggle-button'
 import LanguageToggleButton from './language-toggle-button'
 import { IoLogoGithub } from 'react-icons/io5'
-import { useTranslation } from 'next-i18next';
+import { useTranslation } from 'next-i18next'
 
 const LinkItem = ({ href, path, target, children, ...props }) => {
     const active = path === href
-    const inactiveColor = useColorModeValue('gray200', 'whiteAlpha.900')
+    const inactiveColor = useColorModeValue('gray.800', 'whiteAlpha.900')
     return (
         <Link
             as={NextLink}
@@ -43,11 +43,10 @@ const LinkItem = ({ href, path, target, children, ...props }) => {
 const MenuLink = forwardRef((props, ref) => (
     <Link ref={ref} as={NextLink} {...props} />
 ))
-MenuLink.displayName = 'MenuLink';
+MenuLink.displayName = 'MenuLink'
 
-const Navbar = props => {
-    const { path } = props
-    const { t } = useTranslation('common');
+const Navbar = ({ path }) => {
+    const { t } = useTranslation('common')
 
     return (
         <Box
@@ -57,7 +56,6 @@ const Navbar = props => {
             bg={useColorModeValue('#ffffff40', '#20202380')}
             css={{ backdropFilter: 'blur(6px)' }}
             zIndex={1}
-            {...props}
         >
             <Container
                 display="flex"
@@ -79,7 +77,7 @@ const Navbar = props => {
                     width={{ base: 'full', md: 'auto' }}
                     alignItems="center"
                     flexGrow={1}
-                    mt={{ base: 4, nmd: 0 }}
+                    mt={{ base: 4, md: 0 }}
                 >
                     <LinkItem href="/projects" path={path}>
                         {t('navbar.projects')}
@@ -87,7 +85,10 @@ const Navbar = props => {
                     <LinkItem href="/resume" path={path}>
                         {t('navbar.resume')}
                     </LinkItem>
-                    <LinkItem href="https://photo.stephanegelibert.com/" path={path}>
+                    <LinkItem
+                        href="https://photo.stephanegelibert.com/"
+                        path={path}
+                    >
                         Photo
                     </LinkItem>
                     <LinkItem
@@ -118,18 +119,24 @@ const Navbar = props => {
                             />
                             <MenuList>
                                 <MenuItem as={MenuLink} href="/">
-                                    About
+                                    {t('index.about.title')}
                                 </MenuItem>
                                 <MenuItem as={MenuLink} href="/projects">
-                                    Projects
+                                    {t('navbar.projects')}
                                 </MenuItem>
                                 <MenuItem as={MenuLink} href="/resume">
-                                    Resume
+                                    {t('navbar.resume')}
                                 </MenuItem>
-                                <MenuItem as={MenuLink} href="https://photo.stephanegelibert.com/">
+                                <MenuItem
+                                    as={MenuLink}
+                                    href="https://photo.stephanegelibert.com/"
+                                >
                                     Photo
                                 </MenuItem>
-                                <MenuItem as={MenuLink} href="https://github.com/shinysarc/homepage">
+                                <MenuItem
+                                    as={MenuLink}
+                                    href="https://github.com/shinysarc/homepage"
+                                >
                                     Source
                                 </MenuItem>
                             </MenuList>

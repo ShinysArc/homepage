@@ -1,20 +1,37 @@
 import NextLink from 'next/link'
-import { Button, Container, Badge, Box, Heading, Image, Link, List, ListItem, Icon, useColorModeValue } from '@chakra-ui/react'
+import {
+    Button,
+    Container,
+    Badge,
+    Box,
+    Heading,
+    Image,
+    Link,
+    List,
+    ListItem,
+    Icon,
+    useColorModeValue
+} from '@chakra-ui/react'
 import { ChevronRightIcon } from '@chakra-ui/icons'
 import Layout from '../components/layouts/article'
 import Section from '../components/section'
 import Paragraph from '../components/paragraph'
 import { BioSection, BioYear } from '../components/bio'
-import { IoLogoGithub, IoLogoLinkedin, IoLogoInstagram, IoMail } from 'react-icons/io5'
-import { useTranslation } from 'next-i18next';
-import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
+import {
+    IoLogoGithub,
+    IoLogoLinkedin,
+    IoLogoInstagram,
+    IoMail
+} from 'react-icons/io5'
+import { useTranslation } from 'next-i18next'
 
 const Page = () => {
-    const { t } = useTranslation('common');
+    const { t } = useTranslation('common')
     return (
         <Layout>
             <Container>
-                <Box borderRadius="lg"
+                <Box
+                    borderRadius="lg"
                     bg={useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')}
                     p={3}
                     mb={6}
@@ -35,7 +52,8 @@ const Page = () => {
                         ml={{ md: 6 }}
                         align="center"
                     >
-                        <Image borderColor="whiteAlpha.800"
+                        <Image
+                            borderColor="whiteAlpha.800"
                             borderWidth={2}
                             borderStyle="solid"
                             maxWidth="100px"
@@ -49,32 +67,35 @@ const Page = () => {
 
                 <Section delay={0.1}>
                     <Heading as="h3" variant="section-title">
-                    {t('index.about.title')}
+                        {t('index.about.title')}
                     </Heading>
                     <Paragraph>
                         {t('index.about.text_1')}
                         <br />
                         {t('index.about.text_2')}
                         <br />
-                        {t('index.about.text_3')} {' '}
+                        {t('index.about.text_3')}{' '}
                         <Link href="https://aws.amazon.com">
                             Amazon Web Services
-                        </Link> {t('index.about.text_4')} {' '}
-                        {t('index.about.text_5')} {' '}
-                        <Link href="/resume">
+                        </Link>{' '}
+                        {t('index.about.text_4')} {t('index.about.text_5')}{' '}
+                        <Link as={NextLink} href="/resume">
                             {t('index.about.text_6')}
-                        </Link>
-                        {' '} {t('index.about.text_7')} {' '}
+                        </Link>{' '}
+                        {t('index.about.text_7')}{' '}
                         <Link href="mailto:contact@stephanegelibert.com">
                             {t('index.about.text_8')}
                         </Link>
                     </Paragraph>
                     <Box align="center" my={4}>
-                        <NextLink href="/projects">
-                            <Button rightIcon={<ChevronRightIcon />} colorScheme="teal">
-                                {t('index.about.portfolio')}
-                            </Button>
-                        </NextLink>
+                        <Button
+                            as={NextLink}
+                            href="/projects"
+                            rightIcon={<ChevronRightIcon />}
+                            colorScheme="teal"
+                        >
+                            {t('index.about.portfolio')}
+                        </Button>
                     </Box>
                 </Section>
 
@@ -84,15 +105,22 @@ const Page = () => {
                     </Heading>
                     <List>
                         <ListItem>
-                            <BioYear>{t('index.skills.programming_languages')}</BioYear>
-                            Golang, C, C++, Java, C#, Python, JavaScript/TypeScript
+                            <BioYear>
+                                {t('index.skills.programming_languages')}
+                            </BioYear>
+                            Golang, C, C++, Java, C#, Python,
+                            JavaScript/TypeScript
                         </ListItem>
                         <ListItem>
                             <BioYear>{t('index.skills.tools')}</BioYear>
-                            AWS EC2, ECS, S3, DynamoDB, CloudFormation, Cloudwatch, CDK; Kubernetes, Docker, VMWare ESXi, Ansible
+                            AWS EC2, ECS, S3, DynamoDB, CloudFormation,
+                            Cloudwatch, CDK; Kubernetes, Docker, VMWare ESXi,
+                            Ansible
                         </ListItem>
                         <ListItem>
-                            <BioYear>{t('index.skills.languages.title')}</BioYear>
+                            <BioYear>
+                                {t('index.skills.languages.title')}
+                            </BioYear>
                             {t('index.skills.languages.content')}
                         </ListItem>
                         <ListItem>
@@ -106,37 +134,44 @@ const Page = () => {
                     <Heading as="h3" variant="section-title">
                         {t('index.experience.title')}
                     </Heading>
-                    <List>
+                    <List spacing={6}>
                         <ListItem>
-                            <BioYear>Amazon Web Services</BioYear><Badge>2024 - Present</Badge>
+                            <BioYear>Amazon Web Services</BioYear>
+                            <Badge>2024 - Present</Badge>
                             <br />
                             {t('index.experience.aws_codebuild_1')}
-                            <Link target="_blank" rel="nofollow noopener noreferrer" href="https://aws.amazon.com/codebuild/">AWS CodeBuild</Link>
+                            <Link
+                                target="_blank"
+                                rel="nofollow noopener noreferrer"
+                                href="https://aws.amazon.com/codebuild/"
+                            >
+                                AWS CodeBuild
+                            </Link>
                             {t('index.experience.aws_codebuild_2')}
                             <br />
                             {t('index.experience.aws_mde')}
                         </ListItem>
-                        <br />
                         <ListItem>
-                            <BioYear>Criteo</BioYear><Badge>2024</Badge>
+                            <BioYear>Criteo</BioYear>
+                            <Badge>2024</Badge>
                             <br />
                             {t('index.experience.criteo')}
                         </ListItem>
-                        <br />
                         <ListItem>
-                            <BioYear>Ephemere</BioYear><Badge>2023 - 2024</Badge>
+                            <BioYear>Ephemere</BioYear>
+                            <Badge>2023 - 2024</Badge>
                             <br />
                             {t('index.experience.ephemere')}
                         </ListItem>
-                        <br />
                         <ListItem>
-                            <BioYear>Google Developer Student Club</BioYear><Badge>2022 - 2023</Badge>
+                            <BioYear>Google Developer Student Club</BioYear>
+                            <Badge>2022 - 2023</Badge>
                             <br />
                             {t('index.experience.gdsc')}
                         </ListItem>
-                        <br />
                         <ListItem>
-                            <BioYear>Odin Vision</BioYear><Badge>2022</Badge>
+                            <BioYear>Odin Vision</BioYear>
+                            <Badge>2022</Badge>
                             <br />
                             {t('index.experience.odin_vision')}
                         </ListItem>
@@ -149,30 +184,42 @@ const Page = () => {
                     </Heading>
                     <List>
                         <ListItem>
-                            <BioYear><Badge>Hackathon</Badge> GottaGoHack #4</BioYear>
+                            <BioYear>
+                                <Badge>Hackathon</Badge> GottaGoHack #4
+                            </BioYear>
                             {t('index.side.ggh4')}
-                            <Link href={t.language + "/projects/vitalitypaw"}>
+                            <Link as={NextLink} href="/projects/vitalitypaw">
                                 {t('index.side.this_link')}
-                            </Link>.
+                            </Link>
+                            .
                         </ListItem>
                         <ListItem>
-                            <BioYear><Badge>CTF</Badge> 404CTF #2</BioYear>
+                            <BioYear>
+                                <Badge>CTF</Badge> 404CTF #2
+                            </BioYear>
                             {t('index.side.404ctf')}
                         </ListItem>
                         <ListItem>
-                            <BioYear><Badge>Hackathon</Badge> WaveGame</BioYear>
+                            <BioYear>
+                                <Badge>Hackathon</Badge> WaveGame
+                            </BioYear>
                             {t('index.side.wave_game')}
                         </ListItem>
                         <ListItem>
-                            <BioYear><Badge>Hackathon</Badge> Meta Global Hackathon</BioYear>
+                            <BioYear>
+                                <Badge>Hackathon</Badge> Meta Global Hackathon
+                            </BioYear>
                             {t('index.side.meta')}
                         </ListItem>
                         <ListItem>
-                            <BioYear><Badge>Hackathon</Badge> GottaGoHack #3</BioYear>
+                            <BioYear>
+                                <Badge>Hackathon</Badge> GottaGoHack #3
+                            </BioYear>
                             {t('index.side.ggh3')}
-                            <Link href="/projects/asclepios">
+                            <Link as={NextLink} href="/projects/asclepios">
                                 {t('index.side.this_link')}
-                            </Link>.
+                            </Link>
+                            .
                         </ListItem>
                     </List>
                 </Section>
@@ -211,25 +258,33 @@ const Page = () => {
                     <Heading as="h3" variant="section-title">
                         {t('index.love.title')}♥
                     </Heading>
-                    <List>
+                    <List spacing={6}>
                         <ListItem>
                             <Paragraph>
                                 <BioYear>Taekwondo</BioYear>
                                 {t('index.love.taekwondo')}
                             </Paragraph>
                         </ListItem>
-                        <br />
                         <ListItem>
                             <Paragraph>
                                 <BioYear>
-                                    <Link href="https://www.instagram.com/shinysarc" target="_blank">
+                                    <Link
+                                        href="https://www.instagram.com/shinysarc"
+                                        target="_blank"
+                                    >
                                         {t('index.love.photography_title')}
                                     </Link>
                                 </BioYear>
-                                {t('index.love.photography')}<Link href="https://ephemere.photo/" target="_blank">Ephemere</Link>.
+                                {t('index.love.photography')}
+                                <Link
+                                    href="https://ephemere.photo/"
+                                    target="_blank"
+                                >
+                                    Ephemere
+                                </Link>
+                                .
                             </Paragraph>
                         </ListItem>
-                        <br />
                         <ListItem>
                             <Paragraph>
                                 <BioYear>{t('index.love.music_title')}</BioYear>
@@ -245,32 +300,58 @@ const Page = () => {
                     </Heading>
                     <List>
                         <ListItem>
-                            <Link href="https://linkedin.com/in/stephane-gelibert" target="_blank">
-                                <Button variant="ghost" colorScheme="teal" leftIcon={<Icon as={IoLogoLinkedin} />}>
-                                    @stephane-gelibert
-                                </Button>
-                            </Link>
+                            <Button
+                                as="a"
+                                href="https://linkedin.com/in/stephane-gelibert"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                variant="ghost"
+                                colorScheme="teal"
+                                leftIcon={<Icon as={IoLogoLinkedin} />}
+                            >
+                                {' '}
+                                @stephane-gelibert
+                            </Button>
                         </ListItem>
                         <ListItem>
-                            <Link href="https://github.com/shinysarc" target="_blank">
-                                <Button variant="ghost" colorScheme="teal" leftIcon={<Icon as={IoLogoGithub} />}>
-                                    @shinysarc
-                                </Button>
-                            </Link>
+                            <Button
+                                as="a"
+                                href="https://github.com/shinysarc"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                variant="ghost"
+                                colorScheme="teal"
+                                leftIcon={<Icon as={IoLogoGithub} />}
+                            >
+                                {' '}
+                                @shinysarc
+                            </Button>
                         </ListItem>
                         <ListItem>
-                            <Link href="https://www.instagram.com/shinysarc" target="_blank">
-                                <Button variant="ghost" colorScheme="teal" leftIcon={<Icon as={IoLogoInstagram} />}>
-                                    @shinysarc
-                                </Button>
-                            </Link>
+                            <Button
+                                as="a"
+                                href="https://www.instagram.com/shinysarc"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                variant="ghost"
+                                colorScheme="teal"
+                                leftIcon={<Icon as={IoLogoInstagram} />}
+                            >
+                                {' '}
+                                @shinysarc
+                            </Button>
                         </ListItem>
                         <ListItem>
-                            <Link href="mailto:contact@stephanegelibert.com" target="_blank">
-                                <Button variant="ghost" colorScheme="teal" leftIcon={<Icon as={IoMail} />}>
+                            <Button
+                                as="a"
+                                href="mailto:contact@stephanegelibert.com"
+                                variant="ghost"
+                                colorScheme="teal"
+                                leftIcon={<Icon as={IoMail} />}
+                            >
+                                {' '}
                                 contact@stephanegelibert.com
-                                </Button>
-                            </Link>
+                            </Button>
                         </ListItem>
                     </List>
                 </Section>
@@ -279,13 +360,6 @@ const Page = () => {
     )
 }
 
-export async function getServerSideProps({ locale, req }) {
-  return {
-    props: {
-      ...(await serverSideTranslations(locale, ['common'])),
-      cookies: req.headers.cookie ?? '',
-    },
-  };
-}
+export { getTranslatedServerSideProps as getServerSideProps } from '../lib/page-props'
 
 export default Page

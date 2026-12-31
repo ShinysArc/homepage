@@ -12,11 +12,10 @@ import thumbFIC from '../public/images/projects/fic_preview.png'
 import thumbVitalityPaw from '../public/images/projects/vitalitypaw_preview.png'
 import thumbEpitAPT from '../public/images/projects/epitapt_preview.png'
 import Layout from '../components/layouts/article'
-import { useTranslation } from 'next-i18next';
-import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
+import { useTranslation } from 'next-i18next'
 
 const Projects = () => {
-    const { t } = useTranslation('common');
+    const { t } = useTranslation('common')
     return (
         <Layout title="Projects">
             <Container>
@@ -26,12 +25,20 @@ const Projects = () => {
 
                 <SimpleGrid columns={[1, 1, 2]} gap={6}>
                     <Section>
-                        <WorkGridItem id="epitapt" title="EpitAPT" thumbnail={thumbEpitAPT}>
+                        <WorkGridItem
+                            id="epitapt"
+                            title="EpitAPT"
+                            thumbnail={thumbEpitAPT}
+                        >
                             {t('projects.epitapt')}
                         </WorkGridItem>
                     </Section>
                     <Section>
-                        <WorkGridItem id="vitalitypaw" title="Vitality Paw" thumbnail={thumbVitalityPaw}>
+                        <WorkGridItem
+                            id="vitalitypaw"
+                            title="Vitality Paw"
+                            thumbnail={thumbVitalityPaw}
+                        >
                             {t('projects.vitality_paw')}
                         </WorkGridItem>
                     </Section>
@@ -41,17 +48,29 @@ const Projects = () => {
                         </WorkGridItem>
                     </Section>
                     <Section>
-                        <WorkGridItem id="asclepios" title="Asclepios" thumbnail={thumbAsclepios}>
+                        <WorkGridItem
+                            id="asclepios"
+                            title="Asclepios"
+                            thumbnail={thumbAsclepios}
+                        >
                             {t('projects.asclepios')}
                         </WorkGridItem>
                     </Section>
                     <Section>
-                        <WorkGridItem id="barbytes" title="BarBytes" thumbnail={thumbPING}>
+                        <WorkGridItem
+                            id="barbytes"
+                            title="BarBytes"
+                            thumbnail={thumbPING}
+                        >
                             {t('projects.barbytes')}
                         </WorkGridItem>
                     </Section>
                     <Section>
-                        <WorkGridItem id="tiger" title="Tiger Compiler" thumbnail={thumbTiger}>
+                        <WorkGridItem
+                            id="tiger"
+                            title="Tiger Compiler"
+                            thumbnail={thumbTiger}
+                        >
                             {t('projects.tiger')}
                         </WorkGridItem>
                     </Section>
@@ -61,7 +80,11 @@ const Projects = () => {
                         </WorkGridItem>
                     </Section>
                     <Section>
-                        <WorkGridItem id="42sh" title="42sh" thumbnail={thumb42sh}>
+                        <WorkGridItem
+                            id="42sh"
+                            title="42sh"
+                            thumbnail={thumb42sh}
+                        >
                             {t('projects.42sh')}
                         </WorkGridItem>
                     </Section>
@@ -72,22 +95,15 @@ const Projects = () => {
                     </Section>
                 </SimpleGrid>
                 <Box my={6} align="center">
-                    <NextLink href="/">
-                        <Button colorScheme="teal">{t('main_page')}</Button>
-                    </NextLink>
+                    <Button as={NextLink} href="/" colorScheme="teal">
+                        {t('main_page')}
+                    </Button>
                 </Box>
             </Container>
         </Layout>
     )
 }
 
-export async function getServerSideProps({ locale, req }) {
-  return {
-    props: {
-      ...(await serverSideTranslations(locale, ['common'])),
-      cookies: req.headers.cookie ?? '',
-    },
-  };
-}
+export { getTranslatedServerSideProps as getServerSideProps } from '../lib/page-props'
 
 export default Projects
