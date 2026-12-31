@@ -62,7 +62,9 @@ const SKILLS = [
 ]
 
 const Sheet = props => (
-    <Box
+    <Flex
+        direction="column"
+        justify="space-between"
         width={`min(${A4_WIDTH}, 100vw - 32px)`}
         minHeight={{ lg: A4_HEIGHT }}
         marginLeft={`calc(50% - min(${A4_WIDTH}, 100vw - 32px) / 2)`}
@@ -76,7 +78,7 @@ const Sheet = props => (
         sx={{
             '@media print': {
                 width: 'full',
-                minHeight: 0,
+                minHeight: A4_HEIGHT,
                 margin: 0,
                 paddingX: '11mm',
                 paddingY: '6mm',
@@ -170,31 +172,33 @@ const DownloadButton = () => {
 const Resume = () => (
     <Layout title="Resume">
         <Sheet>
-            <Heading as="h2" fontSize="30px">
-                St&eacute;phane Gelibert
-            </Heading>
-            <Text
-                fontSize="13px"
-                color={useColorModeValue('teal', 'glassTeal')}
-            >
-                <b>Software Engineer</b>, specializing in <b>DevOps</b> and{' '}
-                <b>Cloud</b>
-            </Text>
-            <Wrap spacingX={4} spacingY={1} mt={1} fontSize="13px">
-                {CONTACTS.map(({ icon, label, href }) => (
-                    <WrapItem key={label}>
-                        <ExternalLink
-                            href={href}
-                            display="inline-flex"
-                            alignItems="center"
-                            gap={1}
-                        >
-                            <Icon as={icon} />
-                            {label}
-                        </ExternalLink>
-                    </WrapItem>
-                ))}
-            </Wrap>
+            <Box>
+                <Heading as="h2" fontSize="30px">
+                    St&eacute;phane Gelibert
+                </Heading>
+                <Text
+                    fontSize="13px"
+                    color={useColorModeValue('teal', 'glassTeal')}
+                >
+                    <b>Software Engineer</b>, specializing in <b>DevOps</b> and{' '}
+                    <b>Cloud</b>
+                </Text>
+                <Wrap spacingX={4} spacingY={1} mt={1} fontSize="13px">
+                    {CONTACTS.map(({ icon, label, href }) => (
+                        <WrapItem key={label}>
+                            <ExternalLink
+                                href={href}
+                                display="inline-flex"
+                                alignItems="center"
+                                gap={1}
+                            >
+                                <Icon as={icon} />
+                                {label}
+                            </ExternalLink>
+                        </WrapItem>
+                    ))}
+                </Wrap>
+            </Box>
 
             <Block title="Education">
                 <List>
