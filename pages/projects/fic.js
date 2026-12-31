@@ -29,7 +29,7 @@ const Project = () => {
                     <ListItem>
                         <Meta>Challenges</Meta>
                         <Link
-                            href="https://fic.srs.epita.fr/2024"
+                            href="https://fic.srs.epita.fr/2024/"
                             target="_blank"
                         >
                             Link
