@@ -1,7 +1,7 @@
-import Image from 'next/image'
 import { useRouter } from 'next/router'
 import { AnimatePresence, motion } from 'framer-motion'
 import { IconButton } from '@chakra-ui/react'
+import Flag from './flag'
 
 const LanguageToggleButton = () => {
     const router = useRouter()
@@ -33,15 +33,7 @@ const LanguageToggleButton = () => {
                             : 'Switch to English'
                     }
                     colorScheme="white"
-                    icon={
-                        <Image
-                            src={`/images/icons/${nextLocale}.png`}
-                            width={25}
-                            height={25}
-                            alt=""
-                            unoptimized
-                        />
-                    }
+                    icon={<Flag locale={nextLocale} w={7} />}
                     onClick={handleLanguageToggle}
                 />
             </motion.div>
