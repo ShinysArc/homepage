@@ -24,6 +24,16 @@ $PROJECT_ROOT
 │   # Static files for images and documents
 └── public
 ```
+
+## Nix
+
+```
+nix build
+PORT=3000 ./result/bin/homepage
+```
+
+`nix develop` opens a shell with Node.js and Chromium. When running as a systemd service, set `CacheDirectory=homepage` so optimized images are cached in `/var/cache/homepage`.
+
 ## Credits
 
 Followed this tutorial by Takuya Matsuyama: https://www.youtube.com/watch?v=bSMZgXzC9AA  
