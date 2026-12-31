@@ -9,6 +9,7 @@ const Footer = () => {
             opacity={0.4}
             fontSize="sm"
             suppressHydrationWarning
+            sx={{ '@media print': { display: 'none' } }}
         >
             &copy; {new Date().getFullYear()} {t('footer')}
         </Box>

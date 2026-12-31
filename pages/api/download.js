@@ -2,18 +2,6 @@ import puppeteer from 'puppeteer'
 
 const CACHE_TTL = 60 * 60 * 1000
 
-const PDF_STYLES = `
-    nav,
-    article a[href^="/api/download"] {
-        display: none !important;
-    }
-
-    article {
-        margin-top: -65px !important;
-        margin-left: -15px !important;
-    }
-`
-
 const cache = new Map()
 
 const renderResume = async (port, theme) => {
@@ -40,8 +28,6 @@ const renderResume = async (port, theme) => {
         if (!response.ok()) {
             throw new Error(`Resume page returned ${response.status()}`)
         }
-
-        await page.addStyleTag({ content: PDF_STYLES })
 
         const pdf = await page.pdf({
             format: 'A4',

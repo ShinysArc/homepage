@@ -56,6 +56,7 @@ const Navbar = ({ path }) => {
             bg={useColorModeValue('#ffffff40', '#20202380')}
             css={{ backdropFilter: 'blur(6px)' }}
             zIndex={1}
+            sx={{ '@media print': { display: 'none' } }}
         >
             <Container
                 display="flex"

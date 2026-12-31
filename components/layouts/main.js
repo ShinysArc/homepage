@@ -5,7 +5,7 @@ import Footer from '../footer'
 
 const Main = ({ children, router }) => {
     return (
-        <Box as="main" pb={8}>
+        <Box as="main" pb={8} sx={{ '@media print': { padding: 0 } }}>
             <Head>
                 <meta
                     name="viewport"
@@ -50,7 +50,11 @@ const Main = ({ children, router }) => {
 
             <NavBar path={router.asPath} />
 
-            <Container maxW="container.md" pt={14}>
+            <Container
+                maxW="container.md"
+                pt={14}
+                sx={{ '@media print': { maxWidth: 'full', padding: 0 } }}
+            >
                 {children}
                 <Footer />
             </Container>

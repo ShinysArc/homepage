@@ -6,7 +6,7 @@
   makeFontsConf,
   nodejs,
   chromium,
-  liberation_ttf,
+  inter,
 }:
 let
   packageJson = lib.importJSON ./package.json;
@@ -28,7 +28,6 @@ buildNpmPackage {
       ./package.json
       ./pages
       ./public
-      ./styles
     ];
   };
 
@@ -61,7 +60,7 @@ buildNpmPackage {
       --set NODE_ENV production \
       --set NEXT_TELEMETRY_DISABLED 1 \
       --set-default PUPPETEER_EXECUTABLE_PATH ${lib.getExe chromium} \
-      --set-default FONTCONFIG_FILE ${makeFontsConf { fontDirectories = [ liberation_ttf ]; }}
+      --set-default FONTCONFIG_FILE ${makeFontsConf { fontDirectories = [ inter ]; }}
 
     runHook postInstall
   '';
