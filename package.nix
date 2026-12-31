@@ -37,7 +37,6 @@ buildNpmPackage {
   nativeBuildInputs = [ makeWrapper ];
 
   env = {
-    PUPPETEER_SKIP_DOWNLOAD = "true";
     NEXT_TELEMETRY_DISABLED = "1";
   };
 

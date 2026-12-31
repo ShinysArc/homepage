@@ -13,7 +13,6 @@
       devShells = forAll (pkgs: {
         default = pkgs.mkShell {
           packages = [ pkgs.nodejs ];
-          PUPPETEER_SKIP_DOWNLOAD = "true";
           PUPPETEER_EXECUTABLE_PATH = pkgs.lib.getExe pkgs.chromium;
         };
       });

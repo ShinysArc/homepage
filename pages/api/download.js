@@ -1,12 +1,13 @@
-import puppeteer from 'puppeteer'
+import puppeteer from 'puppeteer-core'
 
+const executablePath = process.env.PUPPETEER_EXECUTABLE_PATH
 const CACHE_TTL = 60 * 60 * 1000
 
 const cache = new Map()
 
 const renderResume = async (port, theme) => {
     const browser = await puppeteer.launch({
-        headless: true,
+        ...(executablePath ? { executablePath } : { channel: 'chrome' }),
         args: [
             '--no-sandbox',
             '--disable-setuid-sandbox',
