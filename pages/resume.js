@@ -61,32 +61,43 @@ const SKILLS = [
     ]
 ]
 
+const SHEET_WIDTH = `min(${A4_WIDTH}, 100vw - 16px)`
+
 const Sheet = props => (
-    <Flex
-        direction="column"
-        justify="space-between"
-        width={`min(${A4_WIDTH}, 100vw - 32px)`}
-        minHeight={{ lg: A4_HEIGHT }}
-        marginLeft={`calc(50% - min(${A4_WIDTH}, 100vw - 32px) / 2)`}
+    <Box
+        width={SHEET_WIDTH}
+        marginLeft={`calc(50% - ${SHEET_WIDTH} / 2)`}
+        minHeight={0}
         marginTop={2}
-        paddingX={{ base: 5, md: '11mm' }}
-        paddingY={{ base: 5, md: '6mm' }}
         boxShadow="1px 1px 10px 1px rgba(0, 0, 0, 0.4)"
-        fontFamily="heading"
-        fontSize="12px"
-        lineHeight={1.5}
         sx={{
+            aspectRatio: '210 / 297',
             '@media print': {
-                width: 'full',
-                minHeight: A4_HEIGHT,
+                width: A4_WIDTH,
                 margin: 0,
-                paddingX: '11mm',
-                paddingY: '6mm',
                 boxShadow: 'none'
             }
         }}
-        {...props}
-    />
+    >
+        <Flex
+            direction="column"
+            justify="space-between"
+            width={A4_WIDTH}
+            height={A4_HEIGHT}
+            paddingX="11mm"
+            paddingY="6mm"
+            fontFamily="heading"
+            fontSize="12px"
+            lineHeight={1.5}
+            transformOrigin="top left"
+            transform={`scale(tan(atan2(${SHEET_WIDTH}, ${A4_WIDTH})))`}
+            sx={{
+                textSizeAdjust: '100%',
+                '@media print': { transform: 'none' }
+            }}
+            {...props}
+        />
+    </Box>
 )
 
 const ExternalLink = props => (
